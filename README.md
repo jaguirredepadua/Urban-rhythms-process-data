@@ -25,8 +25,15 @@ See the top of `process_observations.py`.
 ## Before you trust the numbers
 Counts are people seen per observation, not unique people. Vague words get fixed estimates. Check the `review_flag` column and a sample of rows by hand.
 
-## Privacy
-Do not commit field notes, outputs or sheet links. Raw notes can contain names and descriptions of people. The `.gitignore` blocks spreadsheets and csv files.
+## Authors
+
+José Aguirre, Emma van de Beek, Pippilotta de Galan, Sofia di Scala, Kevin Verzaal and Joris Vromans. Urban Rhythms as Data case in K-buurt, Amsterdam Zuidoost. Living Lab course, MSc MADE, AMS Institute.
+
+## Contact
+
+José Aguirre: jose.aguirredepadua@wur.nl
 
 ## Licence
-Add one before publishing, for example MIT.
+
+MIT License. Free to use and adapt, with credit to the authors.
+
