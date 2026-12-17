@@ -1,0 +1,6 @@
+# Never commit field data or outputs
+outputs/
+*.xlsx
+*.csv
+!places_template.csv
+.env
